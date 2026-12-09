@@ -1,0 +1,5 @@
+GLACIALIS PEOPLE
+Caricare index.html, logo.webp e people.json nella root del repository. Attivare Settings > Pages > Deploy from a branch > main > / (root).
+Modificare people.json per aggiornare i messaggi. Duplicare l'oggetto separandolo con una virgola per aggiungere persone. Date facoltative AAAA-MM-GG inclusive, ora italiana. attivo false nasconde la scheda, ma non elimina i dati pubblicati. foto: nome del file caricato nella root, oppure stringa vuota. titolo: es. Buon anniversario!, Congratulazioni!, Benvenuto nel team!.
+Rotazione 12 secondi, aggiornamento dati ogni minuto (salvo ritardi di pubblicazione GitHub). Per anteprima locale usare un server HTTP, non aprire direttamente index.html dal disco.
+ATTENZIONE: GitHub Pages pubblico rende accessibili i dati anche se la scheda è disattivata. Pubblicare solo con autorizzazione aziendale e rimuovere i dati non necessari; la cronologia Git può conservarli. Non inserire dati riservati.
